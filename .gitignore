@@ -1,0 +1,31 @@
+# Happy Birthday Madeeha 🎉
+
+This is a small surprise website made by **Mazz** for **Madeeha's 19th birthday**.
+
+It includes a personal message:
+> I hate you 2  
+> Main apke jysa hi ban rha hu
+
+Enjoy the confetti and birthday tune!
+
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore log files
+*.log
+
+# Ignore node_modules (if you ever use npm)
+node_modules/
+MIT License
+
+Copyright (c) 2025 Mazz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this website and associated files, to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Website, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Website.
+
+THE WEBSITE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
